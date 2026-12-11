@@ -13,14 +13,14 @@
     <circle id="bearing_cylinder"    style="fill:#ff0000;fill-opacity:1" cx="0" cy="0" r="10.5" />
     <circle id="bearing_screw_4.0mm" style="fill:#000080;fill-opacity:1" cx="0" cy="0" r="2.0" />
     <circle id="spacer_screw_5.0mm"  style="fill:#ff0000;fill-opacity:1" cx="0" cy="0" r="2.5" />
-   	<circle id="spindle_screw_hole_3.0mm"  style="fill:#008080;fill-opacity:1" cx="0" cy="0" r="1.50" />
+    <circle id="spindle_screw_hole_3.0mm"  style="fill:#008080;fill-opacity:1" cx="0" cy="0" r="1.50" />
   </defs>
    
   <g id="bottom" transform="translate(0,0)">
     <path id="contour" 
       style="fill:none;stroke:#0000ff;stroke-width:0.10;opacity:1"
       d="M 0.0,0.0 h 92 v 68 h -15.6 a 32.0 32.0 0 0 1  -60.8 0 h -15.6 z" />
-	  
+   
     <path id="contour" 
       style="fill:none;stroke:#0000ff;stroke-width:0.10;opacity:1"
       d="M 0.0,0.0 h 92 v 68 a 32.0 20.0 0 0 1  -92 0 z" />
@@ -38,8 +38,8 @@
       <use href="#bearing_screw_4.0mm" transform="rotate(-225)  translate(0.0 16)" id="bearing_screw_4.0mm_use36" />
       <use href="#bearing_screw_4.0mm" transform="rotate(-315)  translate(0.0 16)" id="bearing_screw_4.0mm_use38" />
     </g>
-	
-	  <g transform="translate(75,16)">
+ 
+   <g transform="translate(75,16)">
       <use href="#bearing_screw_4.0mm" transform="rotate(-45)   translate(0.0 16)" id="bearing_screw_4.0mm_use32" />
       <use href="#bearing_screw_4.0mm" transform="rotate(-135)  translate(0.0 16)" id="bearing_screw_4.0mm_use34" />
       <use href="#bearing_screw_4.0mm" transform="rotate(-225)  translate(0.0 16)" id="bearing_screw_4.0mm_use40" />
@@ -60,20 +60,20 @@
     <use href="#spacer_screw_5.0mm" transform="translate(83 44)" id="spacer_screw_NE" />
     <use href="#spacer_screw_5.0mm" transform="translate( 9 72)" id="spacer_screw_SW" />
     <use href="#spacer_screw_5.0mm" transform="translate(83 72)" id="spacer_screw_SE" />
-	
-	  <circle  id="spindle_shaft" style="fill:#0000ff;fill-opacity:0.5"
+ 
+    <circle  id="spindle_shaft" style="fill:#0000ff;fill-opacity:0.5"
       cx="46"
       cy="58"
       r="10.0" />
-	  
-	  <g id="spindle_screw_holes" transform="translate(46,58)">
-	    <use href="#spindle_screw_hole_3.0mm" transform="rotate(0)   translate(0.0 17.5)" id="spindle_screw_hole_3.0mm_NN" />
-	    <use href="#spindle_screw_hole_3.0mm" transform="rotate(60)  translate(0.0 17.5)" id="spindle_screw_hole_3.0mm_1" />
-	    <use href="#spindle_screw_hole_3.0mm" transform="rotate(120) translate(0.0 17.5)" id="spindle_screw_hole_3.0mm_2" />
-	    <use href="#spindle_screw_hole_3.0mm" transform="rotate(180) translate(0.0 17.5)" id="spindle_screw_hole_3.0mm_SS" />
-	    <use href="#spindle_screw_hole_3.0mm" transform="rotate(240) translate(0.0 17.5)" id="spindle_screw_hole_3.0mm_3" />
-	    <use href="#spindle_screw_hole_3.0mm" transform="rotate(300) translate(0.0 17.5)" id="spindle_screw_hole_3.0mm_4" />
-	  </g>
+  
+    <g id="spindle_screw_holes" transform="translate(46,58)">
+      <use href="#spindle_screw_hole_3.0mm" transform="rotate(0)   translate(0.0 17.5)" id="spindle_screw_hole_3.0mm_NN" />
+      <use href="#spindle_screw_hole_3.0mm" transform="rotate(60)  translate(0.0 17.5)" id="spindle_screw_hole_3.0mm_1" />
+      <use href="#spindle_screw_hole_3.0mm" transform="rotate(120) translate(0.0 17.5)" id="spindle_screw_hole_3.0mm_2" />
+      <use href="#spindle_screw_hole_3.0mm" transform="rotate(180) translate(0.0 17.5)" id="spindle_screw_hole_3.0mm_SS" />
+      <use href="#spindle_screw_hole_3.0mm" transform="rotate(240) translate(0.0 17.5)" id="spindle_screw_hole_3.0mm_3" />
+      <use href="#spindle_screw_hole_3.0mm" transform="rotate(300) translate(0.0 17.5)" id="spindle_screw_hole_3.0mm_4" />
+    </g>
     <text id="legend"
       xml:space="preserve"
       style="font-style:normal;font-weight:normal;font-size:4.93889px;line-height:1.25;font-family:sans-serif;fill:#000000;fill-opacity:1;stroke:none;stroke-width:0.264583"
@@ -94,11 +94,11 @@
     <g id="lead_screw_screw_screws" transform="translate(46,16)">
       <circle id="lead_screw_main_screw" style="fill:#ff0000;fill-opacity:1" cx="0" cy="0" r="5.0" />
 
-	    <use href="#spindle_screw_hole_3.0mm" transform="rotate(0)   translate(0 8)" id="lead_screw_screw_3.0mm_N" />
-	    <use href="#spindle_screw_hole_3.0mm" transform="rotate(90)  translate(0 8)" id="lead_screw_screw_3.0mm_E" />
-	    <use href="#spindle_screw_hole_3.0mm" transform="rotate(180) translate(0 8)" id="lead_screw_screw_3.0mm_S" />
-	    <use href="#spindle_screw_hole_3.0mm" transform="rotate(270) translate(0 8)" id="lead_screw_screw_3.0mm_W" />
-	  </g>
+      <use href="#spindle_screw_hole_3.0mm" transform="rotate(0)   translate(0 8)" id="lead_screw_screw_3.0mm_N" />
+      <use href="#spindle_screw_hole_3.0mm" transform="rotate(90)  translate(0 8)" id="lead_screw_screw_3.0mm_E" />
+      <use href="#spindle_screw_hole_3.0mm" transform="rotate(180) translate(0 8)" id="lead_screw_screw_3.0mm_S" />
+      <use href="#spindle_screw_hole_3.0mm" transform="rotate(270) translate(0 8)" id="lead_screw_screw_3.0mm_W" />
+    </g>
 
 
     <use href="#bearing_base"        x="1"  y="0"  id="bearing_base_left" />
@@ -112,8 +112,8 @@
       <use href="#bearing_screw_4.0mm" transform="rotate(-225)  translate(0.0 16)" id="bearing_screw_4.0mm_use36" />
       <use href="#bearing_screw_4.0mm" transform="rotate(-315)  translate(0.0 16)" id="bearing_screw_4.0mm_use38" />
     </g>
-	
-	  <g transform="translate(75,16)">
+  
+    <g transform="translate(75,16)">
       <use href="#bearing_screw_4.0mm" transform="rotate(-45)   translate(0.0 16)" id="bearing_screw_4.0mm_use32" />
       <use href="#bearing_screw_4.0mm" transform="rotate(-135)  translate(0.0 16)" id="bearing_screw_4.0mm_use34" />
       <use href="#bearing_screw_4.0mm" transform="rotate(-225)  translate(0.0 16)" id="bearing_screw_4.0mm_use40" />

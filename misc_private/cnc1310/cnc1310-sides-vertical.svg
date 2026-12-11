@@ -10,13 +10,13 @@
   <defs id="defs">
     <circle id="lead_screw_central_hole_22.0mm"   style="fill:#ff0000;fill-opacity:0.2"   cx="0" cy="0" r="11" />
     <circle id="screw_backlash_item_hole_10.0mm"  style="fill:#ff00ff;fill-opacity:1.0"   cx="0" cy="0" r="5.0" />
-	
+
     <circle id="backlash_item_screw_3.0mm" style="fill:#ff00ff;fill-opacity:1"   cx="0" cy="0" r="1.50" />
-	
+
     <rect   id="bearing_base"         style="fill:#000080;fill-opacity:0.2"   width="32" height="32" rx="2" ry="2" x="0" y="0" />
     <circle id="bearing_cylinder"     style="fill:#ff0000;fill-opacity:1.0"   cx="0" cy="0" r="10.5" />
     <circle id="bearing_screw_4.0mm"  style="fill:#000080;fill-opacity:1.0"   cx="0" cy="0" r="2.00" />
-	
+
     <circle id="spacer_screw_5.0mm"   style="fill:#0000ff;fill-opacity:1.0"   cx="0" cy="0" r="2.50" />
 
     <marker id="arrow_m" viewBox="0 0 10 10" refX="10" refY="5" markerWidth="10" markerHeight="10" orient="auto-start-reverse">

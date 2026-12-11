@@ -45,7 +45,7 @@
     
     <!-- backlash -->
     <g id="backlash" transform="translate(45,16)">
-        <use href="#leadscrew_central_hole_ref" id="screw_central_hole" />
+      <use href="#leadscrew_central_hole_ref" id="screw_central_hole" />
     
       <!-- cut through -->
       <use href="#backlash_item_hole_10mm" id="backlash_item_hole" />
@@ -55,6 +55,7 @@
       <use href="#backlash_screw_M3" transform="rotate(0)   translate(8,0)" id="backlash_screw_M3_S" />
       <use href="#backlash_screw_M3" transform="rotate(180) translate(8,0)" id="backlash_screw_M3_N" />
     </g>
+
     <!-- bearing 1 -->
     <g id="bearing_1" transform="translate(0,0)">
       <use href="#bearing_base_ref" id="bearing_1_base" />
@@ -99,10 +100,10 @@
     <g id="spindle" transform="translate(45,67)">
       <circle id="large_circle_indicator" style="fill:#ff00ff;fill-opacity:0.1"  r="45.0" />
       <circle id="spindle-hole2" style="fill:#ff00ff;fill-opacity:1" r="28.5" /> 
-	  <!-- alu parts -->
+      <!-- alu parts -->
       <circle id="spindle-hole" style="fill:#ff0000;fill-opacity:1"  r="27.5" />
       <!-- "small base": diam = 38mm , height = 6mm -->
-	  <circle id="spindle-small-base" style="fill:#ffff00;fill-opacity:1"  r="19.0" />
+      <circle id="spindle-small-base" style="fill:#ffff00;fill-opacity:1"  r="19.0" />
     
       <!-- mounting holes -->
       <use href="#spindle_screw_M4" transform="rotate(0)   translate(0.0 22.5)" id="spindle_screw_M4.5_NN" />
@@ -111,19 +112,18 @@
       <use href="#spindle_screw_M4" transform="rotate(180) translate(0.0 22.5)" id="spindle_screw_M4_SS" />
       <use href="#spindle_screw_M4" transform="rotate(240) translate(0.0 22.5)" id="spindle_screw_M4_3" />
       <use href="#spindle_screw_M4" transform="rotate(300) translate(0.0 22.5)" id="spindle_screw_M4_4" />
-      
     </g>
     
     <g id="spacers"  transform="translate(45,67)">
-       <use href="#spacer_pocket_12mm" transform="rotate(34) translate(36 0)" id="spacer_pocket_SW" />
-       <use href="#spacer_pocket_12mm" transform="translate(0 -5) rotate(-34) translate(36 0)" id="spacer_pocket_NW" />
-       <use href="#spacer_pocket_12mm" transform="translate(0 -5) rotate(34) translate(-36 0)" id="spacer_pocket_NE" />
-       <use href="#spacer_pocket_12mm" transform="rotate(-34) translate(-36 0)" id="spacer_pocket_SE" />
+      <use href="#spacer_pocket_12mm" transform="rotate(34) translate(36 0)" id="spacer_pocket_SW" />
+      <use href="#spacer_pocket_12mm" transform="translate(0 -5) rotate(-34) translate(36 0)" id="spacer_pocket_NW" />
+      <use href="#spacer_pocket_12mm" transform="translate(0 -5) rotate(34) translate(-36 0)" id="spacer_pocket_NE" />
+      <use href="#spacer_pocket_12mm" transform="rotate(-34) translate(-36 0)" id="spacer_pocket_SE" />
        
-       <use href="#spacer_screw_M5" transform="rotate(34) translate(36 0)" id="spacer_screw_M5_SW" />
-       <use href="#spacer_screw_M5" transform="translate(0 -5) rotate(-34) translate(36 0)" id="spacer_screw_M5_NW" />
-       <use href="#spacer_screw_M5" transform="translate(0 -5) rotate(34) translate(-36 0)" id="spacer_screw_M5_NE" />
-       <use href="#spacer_screw_M5" transform="rotate(-34) translate(-36 0)" id="spacer_screw_M5_SE" />
+      <use href="#spacer_screw_M5" transform="rotate(34) translate(36 0)" id="spacer_screw_M5_SW" />
+      <use href="#spacer_screw_M5" transform="translate(0 -5) rotate(-34) translate(36 0)" id="spacer_screw_M5_NW" />
+      <use href="#spacer_screw_M5" transform="translate(0 -5) rotate(34) translate(-36 0)" id="spacer_screw_M5_NE" />
+      <use href="#spacer_screw_M5" transform="rotate(-34) translate(-36 0)" id="spacer_screw_M5_SE" />
     </g>
     
     <g id="lines_ref">

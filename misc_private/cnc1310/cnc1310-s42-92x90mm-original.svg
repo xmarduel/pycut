@@ -13,12 +13,12 @@
     <circle id="bearing_screw_4.0mm" style="fill:#000080;fill-opacity:1" cx="0" cy="0" r="2.0" />
     <circle id="spacer_screw_5.0mm"  style="fill:#ff0000;fill-opacity:1" cx="0" cy="0" r="2.5" />
   </defs>
-   
+
   <g id="layer1" transform="translate(0,0)">
     <path id="contour" 
       style="fill:none;stroke:#0000ff;stroke-width:0.25"
       d="M 0.0,0.0 h 92 v 68 h -15.6 a 32.0 32.0 0 0 1  -60.8 0 h -15.6 v -68 z" />
-  
+
     <use href="#lead_screw_central_hole_ref" x="46"  y="16"  id="lead_screw_central_hole" />
 
     <use href="#bearing_base"        x="1"  y="0"  id="bearing_base_left" />
@@ -32,14 +32,14 @@
     <use href="#bearing_screw_4.0mm" transform="rotate(-225)  translate(0.0 16)" id="bearing_screw_4.0mm_use36" />
     <use href="#bearing_screw_4.0mm" transform="rotate(-315)  translate(0.0 16)" id="bearing_screw_4.0mm_use38" />
     </g>
-	
-	<g transform="translate(75,16)">
+
+  <g transform="translate(75,16)">
     <use href="#bearing_screw_4.0mm" transform="rotate(-45)   translate(0.0 16)" id="bearing_screw_4.0mm_use32" />
     <use href="#bearing_screw_4.0mm" transform="rotate(-135)  translate(0.0 16)" id="bearing_screw_4.0mm_use34" />
     <use href="#bearing_screw_4.0mm" transform="rotate(-225)  translate(0.0 16)" id="bearing_screw_4.0mm_use40" />
     <use href="#bearing_screw_4.0mm" transform="rotate(-315)  translate(0.0 16)" id="bearing_screw_4.0mm_use42" />
     </g>
-	
+
     <circle  id="spindle-hole" style="fill:#ff0000;fill-opacity:1"
       cx="46"
       cy="58"
@@ -48,7 +48,7 @@
       cx="46"
       cy="58"
       r="32.0" />
-      
+
     <use href="#spacer_screw_5.0mm" transform="translate( 9 38)" id="spacer_screw_NW" />
     <use href="#spacer_screw_5.0mm" transform="translate(83 38)" id="spacer_screw_NE" />
     <use href="#spacer_screw_5.0mm" transform="translate( 9 58)" id="spacer_screw_SW" />

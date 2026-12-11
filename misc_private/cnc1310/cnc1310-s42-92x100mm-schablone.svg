@@ -19,32 +19,32 @@
       x="0"
       y="0"
       width="80.0" height="80.0"/>
-	  
+    
     <circle  id="spindle-hole" style="fill:#ff0000;fill-opacity:1"
       cx="0"
       cy="0"
       r="21.0" />
 
 
-	<circle  id="spindle_shaft" style="fill:#0000ff;fill-opacity:0.5"
+  <circle  id="spindle_shaft" style="fill:#0000ff;fill-opacity:0.5"
       cx="0"
       cy="0"
       r="10.1" />
-	  
-	<g id="spindle_screw_holes_4" >
-	  <use href="#spindle_screw_hole_4.0mm" transform="rotate(0)   translate(0.0 14.5)" id="spindle_screw_hole_4.0mm_NN" />
-	  <use href="#spindle_screw_hole_4.0mm" transform="rotate(90)  translate(0.0 14.5)" id="spindle_screw_hole_4.0mm_1" />
-	  <use href="#spindle_screw_hole_4.0mm" transform="rotate(180) translate(0.0 14.5)" id="spindle_screw_hole_4.0mm_2" />
-	  <use href="#spindle_screw_hole_4.0mm" transform="rotate(270) translate(0.0 14.5)" id="spindle_screw_hole_4.0mm_SS" />
-	</g>
-	<g id="spindle_screw_holes_3" >
-	 <!-- <use href="#spindle_screw_hole_3.0mm" transform="rotate(0)   translate(0.0 17.5)" id="spindle_screw_hole_3.0mm_NN" /> -->
-	  <use href="#spindle_screw_hole_3.0mm" transform="rotate(60)  translate(0.0 17.5)" id="spindle_screw_hole_3.0mm_1" />
-	  <use href="#spindle_screw_hole_3.0mm" transform="rotate(120) translate(0.0 17.5)" id="spindle_screw_hole_3.0mm_2" />
-	 <!-- <use href="#spindle_screw_hole_3.0mm" transform="rotate(180) translate(0.0 17.5)" id="spindle_screw_hole_3.0mm_SS" /> -->
-	  <use href="#spindle_screw_hole_3.0mm" transform="rotate(240) translate(0.0 17.5)" id="spindle_screw_hole_3.0mm_3" />
-	  <use href="#spindle_screw_hole_3.0mm" transform="rotate(300) translate(0.0 17.5)" id="spindle_screw_hole_3.0mm_4" />
-	</g>
-    	
+
+  <g id="spindle_screw_holes_4" >
+    <use href="#spindle_screw_hole_4.0mm" transform="rotate(0)   translate(0.0 14.5)" id="spindle_screw_hole_4.0mm_NN" />
+    <use href="#spindle_screw_hole_4.0mm" transform="rotate(90)  translate(0.0 14.5)" id="spindle_screw_hole_4.0mm_1" />
+    <use href="#spindle_screw_hole_4.0mm" transform="rotate(180) translate(0.0 14.5)" id="spindle_screw_hole_4.0mm_2" />
+    <use href="#spindle_screw_hole_4.0mm" transform="rotate(270) translate(0.0 14.5)" id="spindle_screw_hole_4.0mm_SS" />
+  </g>
+  <g id="spindle_screw_holes_3" >
+   <!-- <use href="#spindle_screw_hole_3.0mm" transform="rotate(0)   translate(0.0 17.5)" id="spindle_screw_hole_3.0mm_NN" /> -->
+    <use href="#spindle_screw_hole_3.0mm" transform="rotate(60)  translate(0.0 17.5)" id="spindle_screw_hole_3.0mm_1" />
+    <use href="#spindle_screw_hole_3.0mm" transform="rotate(120) translate(0.0 17.5)" id="spindle_screw_hole_3.0mm_2" />
+   <!-- <use href="#spindle_screw_hole_3.0mm" transform="rotate(180) translate(0.0 17.5)" id="spindle_screw_hole_3.0mm_SS" /> -->
+    <use href="#spindle_screw_hole_3.0mm" transform="rotate(240) translate(0.0 17.5)" id="spindle_screw_hole_3.0mm_3" />
+    <use href="#spindle_screw_hole_3.0mm" transform="rotate(300) translate(0.0 17.5)" id="spindle_screw_hole_3.0mm_4" />
+  </g>
+
 </g>
 </svg>
